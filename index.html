@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestor de Recetas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Gestor de Recetas</h1>
+    <p>Organiza tus platos favoritos de forma sencilla 🍲</p>
+  </header>
+
+  <main>
+    <section id="add-recipe">
+      <h2>Añadir nueva receta</h2>
+      <form id="recipeForm">
+        <input type="text" id="recipeName" placeholder="Nombre de la receta" required />
+        <textarea id="recipeDescription" placeholder="Descripción" required></textarea>
+        <button type="submit">Guardar receta</button>
+      </form>
+    </section>
+
+    <section id="recipes-list">
+      <h2>Mis Recetas</h2>
+      <ul id="recipeContainer"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Javier Portero - Proyecto Kanban</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
